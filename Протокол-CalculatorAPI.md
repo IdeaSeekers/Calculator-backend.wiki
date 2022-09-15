@@ -5,8 +5,8 @@
 В теле запроса ожидается json следующего формата: 
 ``` 
 {
-    authToken: “authToken”,
-    calculation: “2+5+3/2"
+    "authToken": "authToken",
+    "calculation": "2+5+3/2"
 } 
 ```
 * authToken - токен авторизации, необязательное поле, тип String. В случае его отсутствия мы не записываем в базу данных полученный запрос в чью-либо историю. Если токен присутствует, то находим username пользователя по токену и записываем в историю вычислений само вычисление и результат.
@@ -15,14 +15,14 @@
 Формат ответа:
 ``` 
 {
-    currentResult: 8.5,
-    history: [
+    "currentResult": 8.5,
+    "history": [
        {
-           expression: "1+2+5",
-           result: 8.0
+           "expression": "1+2+5",
+           "result": 8.0
        }
     ]
-    comment: “OK"
+    "commen": "OK"
 } 
 ```
 
@@ -38,8 +38,8 @@
 В теле запроса ожидается json следующего формата: 
 ``` 
 {
-    login: “someLogin”,
-    password: “somePass"
+    "login": "someLogin",
+    "password": "somePass"
 } 
 ```
 
@@ -50,7 +50,7 @@
 Формат ответа:
 ``` 
 {
-    authToken: "someToken",
+    "authToken": "someToken",
 } 
 ```
 
@@ -63,8 +63,8 @@
 В теле запроса ожидается json следующего формата: 
 ``` 
 {
-    login: “someLogin”,
-    password: “somePass"
+    "login": "someLogin",
+    "password": "somePass"
 } 
 ```
 
@@ -83,7 +83,7 @@
 В теле запроса ожидается json следующего формата: 
 ``` 
 {
-    authToken: “someToken”
+    "authToken": "someToken"
 } 
 ```
 
@@ -92,10 +92,10 @@
 Формат ответа:
 ``` 
 {
-    history: [
+    "history": [
        {
-           expression: "1+2+5",
-           result: 8.0
+           "expression": "1+2+5",
+           "result": 8.0
        }
     ]
 } 
