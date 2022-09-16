@@ -15,7 +15,7 @@
 Формат ответа:
 ``` 
 {
-    "currentResult": 8.5,
+    "result": 8.5,
     "history": [
        {
            "expression": "1+2+5",
